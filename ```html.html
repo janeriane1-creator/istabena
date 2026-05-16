@@ -1,0 +1,3919 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ESTABINA | Premium Arabic Streetwear - Limited Drops</title>
+
+<meta name="description" content="ESTABINA premium Arabic streetwear brand. Oversized tees, hoodies, cargos and limited drops. Shop exclusive streetwear collections.">
+<meta name="keywords" content="streetwear, arabic fashion, oversized clothing, hoodies, cargo pants, urban fashion">
+<meta name="author" content="ESTABINA">
+
+<!-- Open Graph Meta Tags -->
+<meta property="og:title" content="ESTABINA - Premium Arabic Streetwear">
+<meta property="og:description" content="Own the street with ESTABINA's exclusive drops">
+<meta property="og:type" content="website">
+<meta property="og:image" content="logo.png.png">
+
+<!-- Favicon -->
+<link rel="icon" type="image/png" href="logo.png.png">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700;800&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+/* ==========================================
+   CSS VARIABLES & RESET
+   ========================================== */
+
+:root{
+    /* Colors */
+    --black:#050505;
+    --dark:#0b0b0b;
+    --card:#111111;
+    --card2:#161616;
+    --card3:#1a1a1a;
+    --white:#ffffff;
+    --cream:#f5efe7;
+    --cream-dark:#e8dfd2;
+    --muted:#a7a7a7;
+    --muted-dark:#757575;
+    --line:rgba(255,255,255,0.12);
+    --line-light:rgba(255,255,255,0.08);
+    --maroon:#7a001f;
+    --maroon-light:#b1123b;
+    --maroon-dark:#5c0016;
+    --accent:#ff6b35;
+    --accent-light:#ff8c61;
+    --success:#10b981;
+    --warning:#f59e0b;
+    --error:#ef4444;
+    
+    /* Shadows */
+    --shadow:0 30px 80px rgba(0,0,0,0.45);
+    --shadow-md:0 15px 40px rgba(0,0,0,0.3);
+    --shadow-sm:0 5px 15px rgba(0,0,0,0.2);
+    --shadow-card:0 10px 30px rgba(0,0,0,0.25);
+    
+    /* Transitions */
+    --transition:all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-smooth:all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+    
+    /* Spacing */
+    --spacing-xs:0.5rem;
+    --spacing-sm:1rem;
+    --spacing-md:2rem;
+    --spacing-lg:4rem;
+    --spacing-xl:6rem;
+    
+    /* Border Radius */
+    --radius-sm:4px;
+    --radius-md:8px;
+    --radius-lg:12px;
+    --radius-xl:20px;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+*::before,
+*::after{
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+    font-size:16px;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:var(--black);
+    color:var(--white);
+    overflow-x:hidden;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+}
+
+img{
+    max-width:100%;
+    display:block;
+    height:auto;
+}
+
+a{
+    color:inherit;
+    text-decoration:none;
+    transition:var(--transition);
+}
+
+button{
+    font-family:inherit;
+    border:none;
+    cursor:pointer;
+    transition:var(--transition);
+}
+
+ul{
+    list-style:none;
+}
+
+input,
+textarea,
+select{
+    font-family:inherit;
+    outline:none;
+}
+
+/* ==========================================
+   UTILITY CLASSES
+   ========================================== */
+
+.container{
+    width:min(1200px, calc(100% - 40px));
+    margin:auto;
+}
+
+.container-wide{
+    width:min(1400px, calc(100% - 40px));
+    margin:auto;
+}
+
+.container-narrow{
+    width:min(900px, calc(100% - 40px));
+    margin:auto;
+}
+
+.text-center{
+    text-align:center;
+}
+
+.text-maroon{
+    color:var(--maroon-light);
+}
+
+.bg-dark{
+    background:var(--dark);
+}
+
+.flex{
+    display:flex;
+}
+
+.flex-center{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.flex-between{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.grid{
+    display:grid;
+}
+
+.mt-1{margin-top:var(--spacing-xs);}
+.mt-2{margin-top:var(--spacing-sm);}
+.mt-3{margin-top:var(--spacing-md);}
+.mt-4{margin-top:var(--spacing-lg);}
+
+.mb-1{margin-bottom:var(--spacing-xs);}
+.mb-2{margin-bottom:var(--spacing-sm);}
+.mb-3{margin-bottom:var(--spacing-md);}
+.mb-4{margin-bottom:var(--spacing-lg);}
+
+.visible{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* ==========================================
+   LOADING SCREEN
+   ========================================== */
+
+.loading-screen{
+    position:fixed;
+    inset:0;
+    background:var(--black);
+    z-index:9999;
+    display:grid;
+    place-items:center;
+    transition:opacity 0.5s, visibility 0.5s;
+}
+
+.loading-screen.hidden{
+    opacity:0;
+    visibility:hidden;
+}
+
+.loader{
+    width:60px;
+    height:60px;
+    border:4px solid var(--line);
+    border-top-color:var(--maroon-light);
+    border-radius:50%;
+    animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+    to{transform:rotate(360deg);}
+}
+
+/* ==========================================
+   SCROLL TO TOP BUTTON
+   ========================================== */
+
+.scroll-top{
+    position:fixed;
+    bottom:30px;
+    right:30px;
+    width:50px;
+    height:50px;
+    background:var(--maroon-light);
+    color:white;
+    border-radius:50%;
+    display:grid;
+    place-items:center;
+    font-size:20px;
+    z-index:999;
+    opacity:0;
+    visibility:hidden;
+    transition:var(--transition);
+    box-shadow:var(--shadow-md);
+}
+
+.scroll-top.show{
+    opacity:1;
+    visibility:visible;
+}
+
+.scroll-top:hover{
+    background:var(--maroon);
+    transform:translateY(-5px);
+}
+
+/* ==========================================
+   ANNOUNCEMENT BAR
+   ========================================== */
+
+.announcement{
+    background:var(--maroon);
+    color:white;
+    text-align:center;
+    font-size:12px;
+    letter-spacing:1.6px;
+    text-transform:uppercase;
+    padding:12px 20px;
+    font-weight:700;
+    position:relative;
+    overflow:hidden;
+}
+
+.announcement::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-100%;
+    width:100%;
+    height:100%;
+    background:linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+    animation:shimmer 3s infinite;
+}
+
+@keyframes shimmer{
+    to{left:100%;}
+}
+
+.announcement-close{
+    position:absolute;
+    right:20px;
+    top:50%;
+    transform:translateY(-50%);
+    background:transparent;
+    color:white;
+    width:24px;
+    height:24px;
+    border-radius:50%;
+    font-size:16px;
+    display:grid;
+    place-items:center;
+    transition:var(--transition);
+}
+
+.announcement-close:hover{
+    background:rgba(255,255,255,0.2);
+}
+
+/* ==========================================
+   HEADER & NAVIGATION
+   ========================================== */
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:1000;
+    background:rgba(5,5,5,0.88);
+    backdrop-filter:blur(16px);
+    border-bottom:1px solid var(--line);
+    transition:var(--transition);
+}
+
+header.scrolled{
+    background:rgba(5,5,5,0.95);
+    box-shadow:var(--shadow-sm);
+}
+
+nav{
+    height:86px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:30px;
+}
+
+.brand{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    position:relative;
+}
+
+.brand img{
+    height:120px;
+    width:auto;
+    object-fit:contain;
+    filter:drop-shadow(0 0 14px rgba(255,255,255,0.25));
+    transition:var(--transition);
+}
+
+.brand:hover img{
+    filter:drop-shadow(0 0 20px rgba(177,18,59,0.5));
+}
+
+.brand-text{
+    display:none;
+    font-family:'Space Grotesk',sans-serif;
+    font-size:30px;
+    font-weight:800;
+    letter-spacing:4px;
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:34px;
+    list-style:none;
+}
+
+.nav-links a{
+    font-size:13px;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    color:#e9e9e9;
+    font-weight:700;
+    position:relative;
+    padding:8px 0;
+}
+
+.nav-links a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:0;
+    height:2px;
+    background:var(--maroon-light);
+    transition:width 0.3s ease;
+}
+
+.nav-links a:hover{
+    color:var(--white);
+}
+
+.nav-links a:hover::after{
+    width:100%;
+}
+
+.nav-links a.active{
+    color:var(--maroon-light);
+}
+
+.nav-links a.active::after{
+    width:100%;
+}
+
+.nav-actions{
+    display:flex;
+    align-items:center;
+    gap:14px;
+}
+
+.icon-btn{
+    width:44px;
+    height:44px;
+    border:1px solid var(--line);
+    background:rgba(255,255,255,0.04);
+    color:white;
+    display:grid;
+    place-items:center;
+    cursor:pointer;
+    transition:var(--transition);
+    position:relative;
+    font-size:18px;
+}
+
+.icon-btn:hover{
+    border-color:white;
+    background:white;
+    color:black;
+    transform:translateY(-2px);
+}
+
+.cart-count,
+.wishlist-count{
+    position:absolute;
+    top:-7px;
+    right:-7px;
+    width:21px;
+    height:21px;
+    border-radius:50%;
+    background:var(--maroon-light);
+    color:white;
+    font-size:11px;
+    font-weight:800;
+    display:grid;
+    place-items:center;
+    animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+    0%, 100%{transform:scale(1);}
+    50%{transform:scale(1.1);}
+}
+
+.menu-btn{
+    display:none;
+}
+
+/* ==========================================
+   MOBILE MENU
+   ========================================== */
+
+.mobile-menu{
+    position:fixed;
+    inset:0;
+    background:rgba(5,5,5,0.98);
+    backdrop-filter:blur(20px);
+    z-index:2000;
+    transform:translateX(100%);
+    transition:transform 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    padding:30px;
+    overflow-y:auto;
+}
+
+.mobile-menu.active{
+    transform:translateX(0);
+}
+
+.mobile-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:50px;
+    padding-bottom:20px;
+    border-bottom:1px solid var(--line);
+}
+
+.mobile-top strong{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:28px;
+    letter-spacing:3px;
+}
+
+.mobile-menu ul{
+    list-style:none;
+    display:grid;
+    gap:28px;
+}
+
+.mobile-menu a{
+    font-size:34px;
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:800;
+    text-transform:uppercase;
+    display:block;
+    transition:var(--transition);
+    position:relative;
+    padding-left:20px;
+}
+
+.mobile-menu a::before{
+    content:"→";
+    position:absolute;
+    left:0;
+    opacity:0;
+    transition:var(--transition);
+}
+
+.mobile-menu a:hover{
+    color:var(--maroon-light);
+    transform:translateX(10px);
+}
+
+.mobile-menu a:hover::before{
+    opacity:1;
+}
+
+.mobile-social{
+    margin-top:50px;
+    padding-top:30px;
+    border-top:1px solid var(--line);
+    display:flex;
+    gap:15px;
+}
+
+.mobile-social a{
+    width:50px;
+    height:50px;
+    border:1px solid var(--line);
+    display:grid;
+    place-items:center;
+    font-size:20px;
+    transition:var(--transition);
+}
+
+.mobile-social a:hover{
+    background:var(--maroon-light);
+    border-color:var(--maroon-light);
+}
+
+/* ==========================================
+   HERO SECTION
+   ========================================== */
+
+.hero{
+    min-height:100vh;
+    padding-top:170px;
+    position:relative;
+    display:flex;
+    align-items:center;
+    overflow:hidden;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:
+    linear-gradient(90deg, rgba(5,5,5,0.95) 0%, rgba(5,5,5,0.72) 45%, rgba(5,5,5,0.45) 100%),
+    url("https://images.unsplash.com/photo-1523398002811-999ca8dec234?q=80&w=1974&auto=format&fit=crop");
+    background-size:cover;
+    background-position:center;
+    transform:scale(1.03);
+    z-index:-2;
+    animation:zoomHero 20s infinite alternate;
+}
+
+@keyframes zoomHero{
+    to{transform:scale(1.1);}
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    inset:auto -20% -30% -20%;
+    height:350px;
+    background:radial-gradient(circle, rgba(122,0,31,0.6), transparent 65%);
+    z-index:-1;
+    animation:float 6s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%, 100%{transform:translateY(0);}
+    50%{transform:translateY(-30px);}
+}
+
+.hero-grid{
+    display:grid;
+    grid-template-columns:1.1fr 0.9fr;
+    gap:60px;
+    align-items:center;
+}
+
+.eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    color:var(--cream);
+    border:1px solid var(--line);
+    padding:10px 14px;
+    background:rgba(255,255,255,0.06);
+    backdrop-filter:blur(10px);
+    font-size:12px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    font-weight:800;
+    margin-bottom:24px;
+    animation:fadeInUp 0.8s ease;
+}
+
+.eyebrow span{
+    width:8px;
+    height:8px;
+    background:var(--maroon-light);
+    border-radius:50%;
+    box-shadow:0 0 18px var(--maroon-light);
+    animation:pulse 2s infinite;
+}
+
+.hero h1{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:clamp(56px, 8vw, 112px);
+    line-height:0.9;
+    letter-spacing:-5px;
+    text-transform:uppercase;
+    margin-bottom:26px;
+    animation:fadeInUp 1s ease 0.2s both;
+}
+
+.hero h1 strong{
+    color:var(--cream);
+    -webkit-text-stroke:1px rgba(255,255,255,0.25);
+    display:block;
+}
+
+.hero p{
+    color:#d0d0d0;
+    max-width:610px;
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:34px;
+    animation:fadeInUp 1s ease 0.4s both;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:16px;
+    flex-wrap:wrap;
+    animation:fadeInUp 1s ease 0.6s both;
+}
+
+@keyframes fadeInUp{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    min-height:54px;
+    padding:0 28px;
+    border:1px solid white;
+    cursor:pointer;
+    text-transform:uppercase;
+    letter-spacing:1.6px;
+    font-size:13px;
+    font-weight:900;
+    transition:var(--transition-smooth);
+    position:relative;
+    overflow:hidden;
+}
+
+.btn::before{
+    content:"";
+    position:absolute;
+    top:50%;
+    left:50%;
+    width:0;
+    height:0;
+    border-radius:50%;
+    background:rgba(255,255,255,0.2);
+    transform:translate(-50%, -50%);
+    transition:width 0.6s, height 0.6s;
+}
+
+.btn:hover::before{
+    width:300px;
+    height:300px;
+}
+
+.btn-primary{
+    background:white;
+    color:black;
+}
+
+.btn-primary:hover{
+    background:var(--maroon-light);
+    border-color:var(--maroon-light);
+    color:white;
+    transform:translateY(-3px);
+    box-shadow:0 10px 25px rgba(177,18,59,0.3);
+}
+
+.btn-outline{
+    background:transparent;
+    color:white;
+}
+
+.btn-outline:hover{
+    background:white;
+    color:black;
+    transform:translateY(-3px);
+    box-shadow:0 10px 25px rgba(255,255,255,0.2);
+}
+
+.hero-stats{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+    margin-top:44px;
+    animation:fadeInUp 1s ease 0.8s both;
+}
+
+.stat{
+    border-left:2px solid var(--maroon-light);
+    padding-left:14px;
+}
+
+.stat b{
+    display:block;
+    font-size:26px;
+    font-family:'Space Grotesk',sans-serif;
+    color:var(--maroon-light);
+}
+
+.stat span{
+    color:var(--muted);
+    font-size:12px;
+    text-transform:uppercase;
+    letter-spacing:1.4px;
+}
+
+.hero-card{
+    background:rgba(255,255,255,0.06);
+    border:1px solid var(--line);
+    padding:16px;
+    box-shadow:var(--shadow);
+    backdrop-filter:blur(14px);
+    animation:fadeInRight 1s ease 0.5s both;
+    transition:var(--transition);
+}
+
+@keyframes fadeInRight{
+    from{
+        opacity:0;
+        transform:translateX(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+.hero-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 30px 60px rgba(0,0,0,0.5);
+}
+
+.hero-card img{
+    height:520px;
+    width:100%;
+    object-fit:cover;
+    transition:transform 0.5s;
+}
+
+.hero-card:hover img{
+    transform:scale(1.05);
+}
+
+.hero-card-info{
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+    padding:18px 4px 4px;
+}
+
+.hero-card-info h3{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:22px;
+    letter-spacing:-1px;
+}
+
+.hero-card-info p{
+    margin:0;
+    font-size:13px;
+    color:var(--muted);
+}
+
+.drop-tag{
+    background:var(--maroon);
+    padding:8px 12px;
+    align-self:start;
+    font-size:12px;
+    font-weight:900;
+    letter-spacing:1px;
+    box-shadow:0 5px 15px rgba(122,0,31,0.3);
+}
+
+/* ==========================================
+   MARQUEE
+   ========================================== */
+
+.marquee{
+    border-block:1px solid var(--line);
+    background:#080808;
+    overflow:hidden;
+    white-space:nowrap;
+    padding:8px 0;
+}
+
+.marquee-track{
+    display:inline-flex;
+    animation:marquee 22s linear infinite;
+}
+
+.marquee span{
+    padding:18px 34px;
+    font-size:13px;
+    font-weight:900;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    color:var(--cream);
+    position:relative;
+}
+
+.marquee span::after{
+    content:"•";
+    position:absolute;
+    right:17px;
+    color:var(--maroon-light);
+}
+
+@keyframes marquee{
+    from{transform:translateX(0);}
+    to{transform:translateX(-50%);}
+}
+
+/* ==========================================
+   SECTION STYLES
+   ========================================== */
+
+.section{
+    padding:110px 0;
+    position:relative;
+}
+
+.section-head{
+    display:flex;
+    align-items:end;
+    justify-content:space-between;
+    gap:30px;
+    margin-bottom:44px;
+}
+
+.section-kicker{
+    color:var(--maroon-light);
+    text-transform:uppercase;
+    letter-spacing:2px;
+    font-size:12px;
+    font-weight:900;
+    margin-bottom:12px;
+    display:inline-block;
+    position:relative;
+    padding-left:40px;
+}
+
+.section-kicker::before{
+    content:"";
+    position:absolute;
+    left:0;
+    top:50%;
+    transform:translateY(-50%);
+    width:30px;
+    height:2px;
+    background:var(--maroon-light);
+}
+
+.section-title{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:clamp(38px, 5vw, 64px);
+    letter-spacing:-3px;
+    text-transform:uppercase;
+    line-height:1;
+    position:relative;
+}
+
+.section-title::after{
+    content:"";
+    position:absolute;
+    bottom:-10px;
+    left:0;
+    width:80px;
+    height:4px;
+    background:linear-gradient(90deg, var(--maroon-light), transparent);
+}
+
+.section-text{
+    color:var(--muted);
+    max-width:430px;
+    line-height:1.7;
+    font-size:15px;
+}
+
+.view-all-link{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    color:var(--white);
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:1.5px;
+    font-size:13px;
+    transition:var(--transition);
+}
+
+.view-all-link:hover{
+    color:var(--maroon-light);
+    gap:12px;
+}
+
+/* ==========================================
+   CATEGORIES
+   ========================================== */
+
+.categories{
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:18px;
+}
+
+.category{
+    min-height:210px;
+    border:1px solid var(--line);
+    background:var(--card);
+    padding:22px;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    position:relative;
+    overflow:hidden;
+    transition:var(--transition);
+    cursor:pointer;
+}
+
+.category::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(135deg, rgba(177,18,59,0.32), transparent 55%);
+    opacity:0;
+    transition:var(--transition);
+}
+
+.category::after{
+    content:"→";
+    position:absolute;
+    bottom:22px;
+    right:22px;
+    font-size:24px;
+    color:var(--maroon-light);
+    opacity:0;
+    transform:translateX(-10px);
+    transition:var(--transition);
+}
+
+.category:hover{
+    transform:translateY(-8px);
+    border-color:rgba(255,255,255,0.35);
+    box-shadow:var(--shadow-card);
+}
+
+.category:hover::before{
+    opacity:1;
+}
+
+.category:hover::after{
+    opacity:1;
+    transform:translateX(0);
+}
+
+.category-icon{
+    width:50px;
+    height:50px;
+    background:rgba(177,18,59,0.15);
+    border-radius:50%;
+    display:grid;
+    place-items:center;
+    font-size:24px;
+    color:var(--maroon-light);
+    margin-bottom:15px;
+}
+
+.category h3{
+    position:relative;
+    font-family:'Space Grotesk',sans-serif;
+    font-size:26px;
+    text-transform:uppercase;
+    letter-spacing:-1px;
+}
+
+.category p{
+    position:relative;
+    color:var(--muted);
+    font-size:14px;
+}
+
+/* ==========================================
+   PRODUCTS
+   ========================================== */
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:22px;
+}
+
+.product-card{
+    background:var(--card);
+    border:1px solid var(--line);
+    overflow:hidden;
+    transition:var(--transition);
+    position:relative;
+}
+
+.product-card:hover{
+    transform:translateY(-10px);
+    border-color:rgba(255,255,255,0.35);
+    box-shadow:0 24px 60px rgba(0,0,0,0.35);
+}
+
+.product-img{
+    position:relative;
+    height:360px;
+    overflow:hidden;
+    background:#191919;
+}
+
+.product-img img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.product-card:hover .product-img img{
+    transform:scale(1.15);
+}
+
+.quick-view{
+    position:absolute;
+    bottom:15px;
+    left:50%;
+    transform:translateX(-50%) translateY(100%);
+    background:white;
+    color:black;
+    padding:10px 20px;
+    font-size:12px;
+    font-weight:900;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    opacity:0;
+    transition:var(--transition);
+    white-space:nowrap;
+}
+
+.product-card:hover .quick-view{
+    transform:translateX(-50%) translateY(0);
+    opacity:1;
+}
+
+.badge{
+    position:absolute;
+    top:14px;
+    left:14px;
+    background:white;
+    color:black;
+    padding:8px 11px;
+    font-size:11px;
+    font-weight:900;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    z-index:2;
+    box-shadow:var(--shadow-sm);
+}
+
+.badge.dark{
+    background:var(--maroon-light);
+    color:white;
+}
+
+.badge.limited{
+    background:var(--accent);
+    color:white;
+}
+
+.badge.sale{
+    background:var(--success);
+    color:white;
+}
+
+.heart{
+    position:absolute;
+    top:14px;
+    right:14px;
+    width:40px;
+    height:40px;
+    border:1px solid rgba(255,255,255,0.35);
+    background:rgba(0,0,0,0.5);
+    backdrop-filter:blur(10px);
+    color:white;
+    cursor:pointer;
+    font-size:18px;
+    transition:var(--transition);
+    z-index:2;
+    display:grid;
+    place-items:center;
+}
+
+.heart.active,
+.heart:hover{
+    background:var(--maroon-light);
+    border-color:var(--maroon-light);
+    transform:scale(1.1);
+}
+
+.product-info{
+    padding:20px;
+}
+
+.product-category{
+    color:var(--muted);
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:1.6px;
+    font-weight:800;
+    margin-bottom:8px;
+}
+
+.product-title{
+    font-size:18px;
+    font-weight:800;
+    margin-bottom:8px;
+    transition:var(--transition);
+}
+
+.product-card:hover .product-title{
+    color:var(--maroon-light);
+}
+
+.product-rating{
+    display:flex;
+    align-items:center;
+    gap:5px;
+    margin-bottom:12px;
+}
+
+.stars{
+    color:var(--warning);
+    font-size:14px;
+}
+
+.rating-count{
+    font-size:12px;
+    color:var(--muted);
+}
+
+.product-bottom{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:14px;
+}
+
+.price{
+    font-size:20px;
+    font-weight:900;
+    color:var(--maroon-light);
+}
+
+.price-old{
+    font-size:16px;
+    color:var(--muted);
+    text-decoration:line-through;
+    margin-left:8px;
+}
+
+.add-btn{
+    border:1px solid var(--line);
+    background:white;
+    color:black;
+    padding:11px 14px;
+    font-size:12px;
+    font-weight:900;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    cursor:pointer;
+    transition:var(--transition);
+    position:relative;
+    overflow:hidden;
+}
+
+.add-btn::before{
+    content:"";
+    position:absolute;
+    top:50%;
+    left:50%;
+    width:0;
+    height:0;
+    background:var(--maroon-light);
+    border-radius:50%;
+    transform:translate(-50%, -50%);
+    transition:width 0.6s, height 0.6s;
+}
+
+.add-btn:hover::before{
+    width:200px;
+    height:200px;
+}
+
+.add-btn:hover{
+    color:white;
+    border-color:var(--maroon-light);
+}
+
+.add-btn span{
+    position:relative;
+    z-index:1;
+}
+
+/* ==========================================
+   COLLECTION BANNER
+   ========================================== */
+
+.collection-banner{
+    background:
+    linear-gradient(90deg, rgba(5,5,5,0.92), rgba(5,5,5,0.42)),
+    url("https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1974&auto=format&fit=crop");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    min-height:520px;
+    display:flex;
+    align-items:center;
+    border-block:1px solid var(--line);
+    position:relative;
+}
+
+.collection-banner::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:radial-gradient(circle at center, transparent 0%, rgba(122,0,31,0.2) 100%);
+}
+
+.collection-content{
+    max-width:620px;
+    position:relative;
+    z-index:2;
+}
+
+.collection-content h2{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:clamp(42px, 6vw, 78px);
+    line-height:0.95;
+    letter-spacing:-4px;
+    text-transform:uppercase;
+    margin-bottom:24px;
+}
+
+.collection-content p{
+    color:#d4d4d4;
+    line-height:1.8;
+    margin-bottom:30px;
+    font-size:17px;
+}
+
+/* ==========================================
+   LOOKBOOK
+   ========================================== */
+
+.lookbook{
+    display:grid;
+    grid-template-columns:1.2fr 0.8fr 1fr;
+    gap:18px;
+}
+
+.look{
+    min-height:420px;
+    position:relative;
+    overflow:hidden;
+    border:1px solid var(--line);
+    cursor:pointer;
+}
+
+.look.tall{
+    min-height:560px;
+}
+
+.look img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.look::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(to top, rgba(0,0,0,0.8), transparent 50%);
+    opacity:0;
+    transition:var(--transition);
+}
+
+.look:hover::before{
+    opacity:1;
+}
+
+.look:hover img{
+    transform:scale(1.15);
+}
+
+.look-label{
+    position:absolute;
+    left:18px;
+    bottom:18px;
+    background:rgba(5,5,5,0.75);
+    backdrop-filter:blur(12px);
+    border:1px solid var(--line);
+    padding:14px 16px;
+    z-index:2;
+    transform:translateY(100%);
+    opacity:0;
+    transition:var(--transition);
+}
+
+.look:hover .look-label{
+    transform:translateY(0);
+    opacity:1;
+}
+
+.look-label b{
+    display:block;
+    text-transform:uppercase;
+    font-size:14px;
+    letter-spacing:1px;
+}
+
+.look-label span{
+    color:var(--muted);
+    font-size:12px;
+}
+
+/* ==========================================
+   FEATURES
+   ========================================== */
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:18px;
+}
+
+.feature{
+    background:var(--card);
+    border:1px solid var(--line);
+    padding:28px;
+    text-align:center;
+    transition:var(--transition);
+    position:relative;
+    overflow:hidden;
+}
+
+.feature::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-100%;
+    width:100%;
+    height:100%;
+    background:linear-gradient(90deg, transparent, rgba(177,18,59,0.1), transparent);
+    transition:left 0.5s;
+}
+
+.feature:hover::before{
+    left:100%;
+}
+
+.feature:hover{
+    border-color:var(--maroon-light);
+    transform:translateY(-5px);
+}
+
+.feature-icon{
+    width:64px;
+    height:64px;
+    display:grid;
+    place-items:center;
+    background:var(--maroon);
+    margin:0 auto 20px;
+    font-size:28px;
+    border-radius:50%;
+    box-shadow:0 10px 30px rgba(122,0,31,0.3);
+}
+
+.feature h3{
+    font-size:17px;
+    margin-bottom:10px;
+    font-weight:800;
+}
+
+.feature p{
+    color:var(--muted);
+    line-height:1.7;
+    font-size:14px;
+}
+
+/* ==========================================
+   TESTIMONIALS SECTION
+   ========================================== */
+
+.testimonials{
+    background:var(--dark);
+    padding:110px 0;
+}
+
+.testimonials-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:24px;
+    margin-top:50px;
+}
+
+.testimonial{
+    background:var(--card);
+    border:1px solid var(--line);
+    padding:30px;
+    position:relative;
+    transition:var(--transition);
+}
+
+.testimonial::before{
+    content:""";
+    position:absolute;
+    top:20px;
+    left:20px;
+    font-size:80px;
+    color:var(--maroon-light);
+    opacity:0.1;
+    font-family:'Playfair Display', serif;
+    line-height:1;
+}
+
+.testimonial:hover{
+    border-color:var(--maroon-light);
+    transform:translateY(-8px);
+    box-shadow:var(--shadow-card);
+}
+
+.testimonial-text{
+    margin-bottom:20px;
+    line-height:1.8;
+    font-size:15px;
+    color:var(--muted);
+}
+
+.testimonial-author{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.author-avatar{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    background:var(--maroon);
+    display:grid;
+    place-items:center;
+    font-weight:900;
+    font-size:20px;
+}
+
+.author-info h4{
+    font-size:16px;
+    margin-bottom:2px;
+}
+
+.author-info span{
+    font-size:13px;
+    color:var(--muted);
+}
+
+.testimonial-rating{
+    color:var(--warning);
+    font-size:14px;
+    margin-top:5px;
+}
+
+/* ==========================================
+   NEWSLETTER
+   ========================================== */
+
+.newsletter{
+    background:var(--cream);
+    color:black;
+    padding:80px 0;
+    position:relative;
+    overflow:hidden;
+}
+
+.newsletter::before{
+    content:"";
+    position:absolute;
+    top:-50%;
+    right:-10%;
+    width:500px;
+    height:500px;
+    background:radial-gradient(circle, rgba(122,0,31,0.1), transparent 70%);
+    border-radius:50%;
+}
+
+.newsletter-box{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+    position:relative;
+}
+
+.newsletter h2{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:clamp(36px, 5vw, 64px);
+    line-height:0.95;
+    letter-spacing:-3px;
+    text-transform:uppercase;
+}
+
+.newsletter p{
+    margin-top:18px;
+    color:#444;
+    line-height:1.7;
+    font-size:16px;
+}
+
+.newsletter-perks{
+    margin-top:25px;
+    display:grid;
+    gap:12px;
+}
+
+.perk{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:14px;
+    font-weight:600;
+}
+
+.perk i{
+    color:var(--maroon);
+}
+
+.newsletter-form{
+    display:flex;
+    gap:10px;
+    position:relative;
+}
+
+.newsletter-form input{
+    flex:1;
+    min-height:58px;
+    border:2px solid #333;
+    padding:0 18px;
+    background:white;
+    font-size:15px;
+    outline:none;
+    transition:var(--transition);
+}
+
+.newsletter-form input:focus{
+    border-color:var(--maroon);
+}
+
+.newsletter-form button{
+    min-height:58px;
+    padding:0 30px;
+    background:black;
+    color:white;
+    border:2px solid black;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    font-weight:900;
+    cursor:pointer;
+    transition:var(--transition);
+    position:relative;
+    overflow:hidden;
+}
+
+.newsletter-form button::before{
+    content:"";
+    position:absolute;
+    top:50%;
+    left:50%;
+    width:0;
+    height:0;
+    background:var(--maroon);
+    border-radius:50%;
+    transform:translate(-50%, -50%);
+    transition:width 0.6s, height 0.6s;
+}
+
+.newsletter-form button:hover::before{
+    width:300px;
+    height:300px;
+}
+
+.newsletter-form button:hover{
+    border-color:var(--maroon);
+}
+
+.newsletter-form button span{
+    position:relative;
+    z-index:1;
+}
+
+/* ==========================================
+   INSTAGRAM FEED
+   ========================================== */
+
+.instagram-feed{
+    padding:80px 0;
+    background:var(--black);
+}
+
+.instagram-grid{
+    display:grid;
+    grid-template-columns:repeat(6, 1fr);
+    gap:10px;
+    margin-top:40px;
+}
+
+.insta-item{
+    position:relative;
+    aspect-ratio:1;
+    overflow:hidden;
+    cursor:pointer;
+}
+
+.insta-item img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:transform 0.5s;
+}
+
+.insta-overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(122,0,31,0.9);
+    display:grid;
+    place-items:center;
+    opacity:0;
+    transition:var(--transition);
+}
+
+.insta-item:hover .insta-overlay{
+    opacity:1;
+}
+
+.insta-item:hover img{
+    transform:scale(1.1);
+}
+
+.insta-overlay i{
+    font-size:30px;
+    color:white;
+}
+
+/* ==========================================
+   FOOTER
+   ========================================== */
+
+footer{
+    background:#060606;
+    border-top:1px solid var(--line);
+    padding:70px 0 30px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:1.5fr 1fr 1fr 1fr;
+    gap:40px;
+    margin-bottom:50px;
+}
+
+.footer-logo{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:32px;
+    letter-spacing:4px;
+    font-weight:800;
+    margin-bottom:18px;
+    color:var(--maroon-light);
+}
+
+.footer-text{
+    color:var(--muted);
+    line-height:1.8;
+    max-width:360px;
+    margin-bottom:20px;
+}
+
+.footer-col h3{
+    font-size:14px;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    margin-bottom:20px;
+    font-weight:800;
+    position:relative;
+    padding-bottom:10px;
+}
+
+.footer-col h3::after{
+    content:"";
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:30px;
+    height:2px;
+    background:var(--maroon-light);
+}
+
+.footer-col ul{
+    list-style:none;
+    display:grid;
+    gap:12px;
+}
+
+.footer-col a{
+    color:var(--muted);
+    font-size:14px;
+    transition:var(--transition);
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+}
+
+.footer-col a:hover{
+    color:white;
+    padding-left:5px;
+}
+
+.footer-col a::before{
+    content:"→";
+    opacity:0;
+    transition:var(--transition);
+}
+
+.footer-col a:hover::before{
+    opacity:1;
+}
+
+.socials{
+    display:flex;
+    gap:10px;
+    margin-top:22px;
+}
+
+.socials a{
+    width:44px;
+    height:44px;
+    border:1px solid var(--line);
+    display:grid;
+    place-items:center;
+    color:white;
+    font-size:16px;
+    transition:var(--transition);
+}
+
+.socials a:hover{
+    background:var(--maroon-light);
+    border-color:var(--maroon-light);
+    transform:translateY(-5px);
+}
+
+.payment-methods{
+    display:flex;
+    gap:10px;
+    margin-top:20px;
+    flex-wrap:wrap;
+}
+
+.payment-icon{
+    width:50px;
+    height:32px;
+    background:var(--card2);
+    border:1px solid var(--line);
+    display:grid;
+    place-items:center;
+    font-size:20px;
+    color:var(--muted);
+}
+
+.footer-bottom{
+    border-top:1px solid var(--line);
+    padding-top:24px;
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+    color:var(--muted);
+    font-size:13px;
+    flex-wrap:wrap;
+}
+
+.footer-links{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.footer-links a{
+    color:var(--muted);
+    transition:var(--transition);
+}
+
+.footer-links a:hover{
+    color:white;
+}
+
+/* ==========================================
+   CART DRAWER - ENHANCED
+   ========================================== */
+
+.overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.7);
+    backdrop-filter:blur(5px);
+    z-index:2500;
+    opacity:0;
+    pointer-events:none;
+    transition:opacity 0.3s;
+}
+
+.overlay.active{
+    opacity:1;
+    pointer-events:auto;
+}
+
+.cart-drawer{
+    position:fixed;
+    top:0;
+    right:0;
+    width:min(450px, 100%);
+    height:100vh;
+    background:#0c0c0c;
+    z-index:3000;
+    transform:translateX(100%);
+    transition:transform 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    border-left:1px solid var(--line);
+    display:flex;
+    flex-direction:column;
+    box-shadow:-10px 0 30px rgba(0,0,0,0.5);
+}
+
+.cart-drawer.active{
+    transform:translateX(0);
+}
+
+.cart-head{
+    padding:28px 24px;
+    border-bottom:1px solid var(--line);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(122,0,31,0.05);
+}
+
+.cart-head h3{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:24px;
+    letter-spacing:-1px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.cart-head h3 i{
+    color:var(--maroon-light);
+}
+
+.close-btn{
+    width:40px;
+    height:40px;
+    border:1px solid var(--line);
+    background:transparent;
+    color:white;
+    cursor:pointer;
+    font-size:20px;
+    transition:var(--transition);
+    display:grid;
+    place-items:center;
+}
+
+.close-btn:hover{
+    background:var(--maroon-light);
+    border-color:var(--maroon-light);
+    transform:rotate(90deg);
+}
+
+.cart-items{
+    flex:1;
+    overflow:auto;
+    padding:20px;
+}
+
+.cart-items::-webkit-scrollbar{
+    width:8px;
+}
+
+.cart-items::-webkit-scrollbar-track{
+    background:var(--card);
+}
+
+.cart-items::-webkit-scrollbar-thumb{
+    background:var(--maroon-light);
+    border-radius:10px;
+}
+
+.empty-cart{
+    color:var(--muted);
+    line-height:1.7;
+    padding:50px 20px;
+    text-align:center;
+}
+
+.empty-cart-icon{
+    font-size:60px;
+    margin-bottom:20px;
+    opacity:0.3;
+}
+
+.cart-item{
+    display:grid;
+    grid-template-columns:90px 1fr auto;
+    gap:16px;
+    align-items:center;
+    padding:16px 0;
+    border-bottom:1px solid var(--line);
+    animation:slideIn 0.3s ease;
+}
+
+@keyframes slideIn{
+    from{
+        opacity:0;
+        transform:translateX(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+.cart-item-img{
+    width:90px;
+    height:110px;
+    border:1px solid var(--line);
+    overflow:hidden;
+    position:relative;
+}
+
+.cart-item-img img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.cart-item-details h4{
+    font-size:15px;
+    margin-bottom:6px;
+    font-weight:700;
+}
+
+.cart-item-details p{
+    color:var(--muted);
+    font-size:12px;
+    margin-bottom:8px;
+}
+
+.cart-item-price{
+    font-weight:900;
+    font-size:16px;
+    color:var(--maroon-light);
+    margin-bottom:10px;
+}
+
+.quantity-selector{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    border:1px solid var(--line);
+    padding:4px;
+    background:var(--card2);
+}
+
+.qty-btn{
+    width:28px;
+    height:28px;
+    background:transparent;
+    color:white;
+    border:none;
+    font-size:16px;
+    cursor:pointer;
+    transition:var(--transition);
+    display:grid;
+    place-items:center;
+}
+
+.qty-btn:hover{
+    background:var(--maroon-light);
+}
+
+.qty-value{
+    min-width:30px;
+    text-align:center;
+    font-weight:700;
+    font-size:14px;
+}
+
+.remove-item{
+    background:transparent;
+    color:var(--muted);
+    border:0;
+    cursor:pointer;
+    font-size:22px;
+    padding:10px;
+    transition:var(--transition);
+}
+
+.remove-item:hover{
+    color:var(--error);
+    transform:rotate(90deg);
+}
+
+.cart-summary{
+    padding:20px;
+    border-top:1px solid var(--line);
+    background:rgba(122,0,31,0.05);
+}
+
+.promo-code{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.promo-code input{
+    flex:1;
+    padding:12px;
+    border:1px solid var(--line);
+    background:var(--card);
+    color:white;
+    font-size:13px;
+}
+
+.promo-code button{
+    padding:12px 20px;
+    background:var(--card2);
+    color:white;
+    border:1px solid var(--line);
+    font-size:12px;
+    font-weight:700;
+    text-transform:uppercase;
+}
+
+.promo-code button:hover{
+    background:var(--maroon-light);
+    border-color:var(--maroon-light);
+}
+
+.cart-totals{
+    margin-bottom:20px;
+}
+
+.cart-total-row{
+    display:flex;
+    justify-content:space-between;
+    padding:8px 0;
+    font-size:14px;
+    color:var(--muted);
+}
+
+.cart-total-row.total{
+    font-size:18px;
+    font-weight:900;
+    color:white;
+    padding-top:12px;
+    border-top:1px solid var(--line);
+    margin-top:8px;
+}
+
+.cart-total-row.total .amount{
+    color:var(--maroon-light);
+}
+
+.cart-footer{
+    padding:24px;
+    border-top:1px solid var(--line);
+}
+
+.checkout{
+    width:100%;
+    height:56px;
+    background:white;
+    color:black;
+    border:0;
+    font-weight:900;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+    cursor:pointer;
+    font-size:14px;
+    margin-bottom:12px;
+    transition:var(--transition);
+    position:relative;
+    overflow:hidden;
+}
+
+.checkout::before{
+    content:"";
+    position:absolute;
+    top:50%;
+    left:50%;
+    width:0;
+    height:0;
+    background:var(--maroon-light);
+    border-radius:50%;
+    transform:translate(-50%, -50%);
+    transition:width 0.6s, height 0.6s;
+}
+
+.checkout:hover::before{
+    width:500px;
+    height:500px;
+}
+
+.checkout:hover{
+    color:white;
+}
+
+.checkout span{
+    position:relative;
+    z-index:1;
+}
+
+.secure-checkout{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    font-size:12px;
+    color:var(--muted);
+    margin-top:12px;
+}
+
+.secure-checkout i{
+    color:var(--success);
+}
+
+/* ==========================================
+   WISHLIST DRAWER
+   ========================================== */
+
+.wishlist-drawer{
+    position:fixed;
+    top:0;
+    right:0;
+    width:min(450px, 100%);
+    height:100vh;
+    background:#0c0c0c;
+    z-index:3000;
+    transform:translateX(100%);
+    transition:transform 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    border-left:1px solid var(--line);
+    display:flex;
+    flex-direction:column;
+    box-shadow:-10px 0 30px rgba(0,0,0,0.5);
+}
+
+.wishlist-drawer.active{
+    transform:translateX(0);
+}
+
+/* ==========================================
+   QUICK VIEW MODAL
+   ========================================== */
+
+.quick-view-modal{
+    position:fixed;
+    inset:0;
+    z-index:3500;
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+}
+
+.quick-view-modal.active{
+    display:flex;
+}
+
+.quick-view-content{
+    background:var(--card);
+    border:1px solid var(--line);
+    max-width:900px;
+    width:100%;
+    max-height:90vh;
+    overflow:auto;
+    position:relative;
+    animation:modalSlideUp 0.4s ease;
+}
+
+@keyframes modalSlideUp{
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.quick-view-close{
+    position:absolute;
+    top:20px;
+    right:20px;
+    width:40px;
+    height:40px;
+    background:rgba(0,0,0,0.7);
+    color:white;
+    border:1px solid var(--line);
+    z-index:10;
+    cursor:pointer;
+    font-size:20px;
+}
+
+.quick-view-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    padding:40px;
+}
+
+.quick-view-image{
+    aspect-ratio:1;
+}
+
+.quick-view-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.quick-view-details h2{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:32px;
+    margin-bottom:15px;
+}
+
+.quick-view-price{
+    font-size:28px;
+    font-weight:900;
+    color:var(--maroon-light);
+    margin-bottom:20px;
+}
+
+.quick-view-description{
+    color:var(--muted);
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.size-selector{
+    margin-bottom:25px;
+}
+
+.size-selector h4{
+    font-size:14px;
+    margin-bottom:12px;
+    text-transform:uppercase;
+    letter-spacing:1px;
+}
+
+.sizes{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.size-option{
+    width:50px;
+    height:50px;
+    border:1px solid var(--line);
+    display:grid;
+    place-items:center;
+    cursor:pointer;
+    transition:var(--transition);
+    font-weight:700;
+}
+
+.size-option:hover,
+.size-option.selected{
+    border-color:var(--maroon-light);
+    background:var(--maroon-light);
+}
+
+/* ==========================================
+   SEARCH MODAL
+   ========================================== */
+
+.search-modal{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.95);
+    backdrop-filter:blur(10px);
+    z-index:3500;
+    display:none;
+    align-items:flex-start;
+    justify-content:center;
+    padding-top:100px;
+}
+
+.search-modal.active{
+    display:flex;
+}
+
+.search-container{
+    width:min(700px, 90%);
+    position:relative;
+}
+
+.search-input{
+    width:100%;
+    padding:20px 60px 20px 20px;
+    background:var(--card);
+    border:2px solid var(--line);
+    color:white;
+    font-size:24px;
+    outline:none;
+}
+
+.search-input:focus{
+    border-color:var(--maroon-light);
+}
+
+.search-close{
+    position:absolute;
+    right:15px;
+    top:50%;
+    transform:translateY(-50%);
+    background:transparent;
+    color:white;
+    border:none;
+    font-size:28px;
+    cursor:pointer;
+}
+
+.search-results{
+    margin-top:20px;
+    background:var(--card);
+    border:1px solid var(--line);
+    max-height:400px;
+    overflow:auto;
+}
+
+.search-result-item{
+    display:flex;
+    gap:15px;
+    padding:15px;
+    border-bottom:1px solid var(--line);
+    transition:var(--transition);
+    cursor:pointer;
+}
+
+.search-result-item:hover{
+    background:var(--card2);
+}
+
+.search-result-img{
+    width:60px;
+    height:60px;
+    object-fit:cover;
+}
+
+.search-result-info h4{
+    font-size:14px;
+    margin-bottom:5px;
+}
+
+.search-result-info p{
+    font-size:12px;
+    color:var(--muted);
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+   ========================================== */
+
+@media(max-width:1000px){
+    .hero-grid,
+    .newsletter-box,
+    .quick-view-grid{
+        grid-template-columns:1fr;
+    }
+
+    .hero-card{
+        display:none;
+    }
+
+    .products{
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+    .categories,
+    .features,
+    .testimonials-grid{
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+    .lookbook{
+        grid-template-columns:1fr;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .instagram-grid{
+        grid-template-columns:repeat(3, 1fr);
+    }
+}
+
+@media(max-width:768px){
+    .announcement{
+        font-size:10px;
+        padding:10px;
+    }
+
+    nav{
+        height:74px;
+    }
+
+    .brand img{
+        height:90px;
+    }
+
+    .nav-links{
+        display:none;
+    }
+
+    .menu-btn{
+        display:grid;
+    }
+
+    .hero{
+        padding-top:145px;
+        min-height:92vh;
+    }
+
+    .hero h1{
+        letter-spacing:-3px;
+    }
+
+    .section{
+        padding:80px 0;
+    }
+
+    .section-head{
+        display:block;
+    }
+
+    .section-text{
+        margin-top:16px;
+    }
+
+    .products,
+    .categories,
+    .features,
+    .testimonials-grid{
+        grid-template-columns:1fr;
+    }
+
+    .product-img{
+        height:420px;
+    }
+
+    .newsletter-form{
+        flex-direction:column;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+
+    .footer-bottom{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .instagram-grid{
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+    .cart-drawer,
+    .wishlist-drawer{
+        width:100%;
+    }
+}
+
+@media(max-width:480px){
+    .container{
+        width:min(100% - 28px, 1200px);
+    }
+
+    .hero-buttons .btn{
+        width:100%;
+    }
+
+    .product-img{
+        height:360px;
+    }
+
+    .mobile-menu a{
+        font-size:28px;
+    }
+
+    .quick-view-grid{
+        padding:20px;
+    }
+}
+
+/* ==========================================
+   PRINT STYLES
+   ========================================== */
+
+@media print{
+    header,
+    footer,
+    .cart-drawer,
+    .overlay,
+    .scroll-top,
+    .announcement{
+        display:none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Loading Screen -->
+<div class="loading-screen" id="loadingScreen">
+    <div class="loader"></div>
+</div>
+
+<!-- Scroll to Top -->
+<button class="scroll-top" id="scrollTop">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<!-- Announcement Bar -->
+<div class="announcement" id="announcement">
+    <span>Limited drop live now — free shipping on orders over $100 ⚡</span>
+    <button class="announcement-close" onclick="closeAnnouncement()">×</button>
+</div>
+
+<!-- Header -->
+<header id="header">
+    <div class="container">
+        <nav>
+            <a href="#home" class="brand">
+                <img src="logo.png.png" alt="ESTABINA Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                <span class="brand-text">ESTABINA</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#lookbook">Lookbook</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="icon-btn" onclick="openSearch()" aria-label="Search">
+                    <i class="fas fa-search"></i>
+                </button>
+
+                <button class="icon-btn" onclick="openWishlist()" aria-label="Open wishlist">
+                    <i class="fas fa-heart"></i>
+                    <span class="wishlist-count">0</span>
+                </button>
+
+                <button class="icon-btn" onclick="openCart()" aria-label="Open cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </button>
+
+                <button class="icon-btn menu-btn" onclick="toggleMenu()" aria-label="Open menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-top">
+        <strong>ESTABINA</strong>
+        <button class="icon-btn" onclick="toggleMenu()">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <ul>
+        <li><a onclick="toggleMenu()" href="#home">Home</a></li>
+        <li><a onclick="toggleMenu()" href="#shop">Shop</a></li>
+        <li><a onclick="toggleMenu()" href="#collections">Collections</a></li>
+        <li><a onclick="toggleMenu()" href="#lookbook">Lookbook</a></li>
+        <li><a onclick="toggleMenu()" href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="mobile-social">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+    </div>
+</div>
+
+<!-- Main Content -->
+<main>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+    <div class="container hero-grid">
+
+        <div class="hero-copy">
+            <div class="eyebrow">
+                <span></span>
+                Premium Arabic Streetwear
+            </div>
+
+            <h1>
+                Own The <br>
+                <strong>Street</strong>
+            </h1>
+
+            <p>
+                ESTABINA is built for the new generation — oversized silhouettes,
+                premium essentials, bold street energy and limited drops.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#shop" class="btn btn-primary">
+                    <span>Shop New Drop</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#collections" class="btn btn-outline">
+                    <span>View Collection</span>
+                </a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat">
+                    <b>24H</b>
+                    <span>Fast Dispatch</span>
+                </div>
+
+                <div class="stat">
+                    <b>100%</b>
+                    <span>Premium Cotton</span>
+                </div>
+
+                <div class="stat">
+                    <b>Limited</b>
+                    <span>Small Batch Drops</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-card">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1200&auto=format&fit=crop" alt="ESTABINA Drop">
+
+            <div class="hero-card-info">
+                <div>
+                    <h3>Drop 01</h3>
+                    <p>Oversized essentials for everyday streetwear.</p>
+                </div>
+
+                <div class="drop-tag">
+                    NEW
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Marquee -->
+<div class="marquee">
+    <div class="marquee-track">
+        <span>ESTABINA</span>
+        <span>New Generation Streetwear</span>
+        <span>Limited Drops</span>
+        <span>Premium Quality</span>
+        <span>Arabic Streetwear</span>
+        <span>Free Shipping Over $100</span>
+        <span>ESTABINA</span>
+        <span>New Generation Streetwear</span>
+        <span>Limited Drops</span>
+        <span>Premium Quality</span>
+        <span>Arabic Streetwear</span>
+        <span>Free Shipping Over $100</span>
+    </div>
+</div>
+
+<!-- Categories Section -->
+<section class="section">
+    <div class="container">
+
+        <div class="section-head">
+            <div>
+                <div class="section-kicker">Shop By Category</div>
+                <h2 class="section-title">Essentials</h2>
+            </div>
+
+            <p class="section-text">
+                Build your wardrobe with clean silhouettes, heavyweight fabrics and pieces made to last.
+            </p>
+        </div>
+
+        <div class="categories">
+            <a href="#shop" class="category">
+                <div class="category-icon">
+                    <i class="fas fa-tshirt"></i>
+                </div>
+                <h3>Tees</h3>
+                <p>Oversized premium cotton</p>
+            </a>
+
+            <a href="#shop" class="category">
+                <div class="category-icon">
+                    <i class="fas fa-vest"></i>
+                </div>
+                <h3>Hoodies</h3>
+                <p>Heavyweight street fit</p>
+            </a>
+
+            <a href="#shop" class="category">
+                <div class="category-icon">
+                    <i class="fas fa-vest-patches"></i>
+                </div>
+                <h3>Cargos</h3>
+                <p>Loose urban silhouette</p>
+            </a>
+
+            <a href="#shop" class="category">
+                <div class="category-icon">
+                    <i class="fas fa-baseball-cap"></i>
+                </div>
+                <h3>Accessories</h3>
+                <p>Caps, bags and details</p>
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- Products Section -->
+<section class="section" id="shop">
+    <div class="container">
+
+        <div class="section-head">
+            <div>
+                <div class="section-kicker">Just Dropped</div>
+                <h2 class="section-title">New Arrivals</h2>
+            </div>
+
+            <a href="#" class="view-all-link">
+                View All
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+
+        <div class="products">
+
+            <article class="product-card" data-name="Oversized Signature Tee" data-price="45" data-img="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=900&auto=format&fit=crop">
+                <div class="product-img">
+                    <span class="badge dark">New</span>
+                    <button class="heart">♡</button>
+                    <button class="quick-view">Quick View</button>
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=900&auto=format&fit=crop" alt="Oversized Signature Tee">
+                </div>
+                <div class="product-info">
+                    <div class="product-category">T-Shirt</div>
+                    <h3 class="product-title">Oversized Signature Tee</h3>
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="rating-count">(127)</span>
+                    </div>
+                    <div class="product-bottom">
+                        <div class="price">$45</div>
+                        <button class="add-btn"><span>Add</span></button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-name="Heavy Street Hoodie" data-price="78" data-img="https://images.unsplash.com/photo-1556821840-3a63f95609a7?q=80&w=900&auto=format&fit=crop">
+                <div class="product-img">
+                    <span class="badge">Best Seller</span>
+                    <button class="heart">♡</button>
+                    <button class="quick-view">Quick View</button>
+                    <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?q=80&w=900&auto=format&fit=crop" alt="Heavy Street Hoodie">
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Hoodie</div>
+                    <h3 class="product-title">Heavy Street Hoodie</h3>
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="rating-count">(203)</span>
+                    </div>
+                    <div class="product-bottom">
+                        <div class="price">$78</div>
+                        <button class="add-btn"><span>Add</span></button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-name="Wide Cargo Pants" data-price="68" data-img="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?q=80&w=900&auto=format&fit=crop">
+                <div class="product-img">
+                    <span class="badge dark">Drop 01</span>
+                    <button class="heart">♡</button>
+                    <button class="quick-view">Quick View</button>
+                    <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?q=80&w=900&auto=format&fit=crop" alt="Wide Cargo Pants">
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Pants</div>
+                    <h3 class="product-title">Wide Cargo Pants</h3>
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <span class="rating-count">(89)</span>
+                    </div>
+                    <div class="product-bottom">
+                        <div class="price">$68</div>
+                        <button class="add-btn"><span>Add</span></button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-name="Washed Zip Hoodie" data-price="88" data-img="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?q=80&w=900&auto=format&fit=crop">
+                <div class="product-img">
+                    <span class="badge limited">Limited</span>
+                    <button class="heart">♡</button>
+                    <button class="quick-view">Quick View</button>
+                    <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?q=80&w=900&auto=format&fit=crop" alt="Washed Zip Hoodie">
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Hoodie</div>
+                    <h3 class="product-title">Washed Zip Hoodie</h3>
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="rating-count">(156)</span>
+                    </div>
+                    <div class="product-bottom">
+                        <div class="price">$88</div>
+                        <button class="add-btn"><span>Add</span></button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-name="Boxy Arabic Tee" data-price="52" data-img="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?q=80&w=900&auto=format&fit=crop">
+                <div class="product-img">
+                    <span class="badge dark">New</span>
+                    <button class="heart">♡</button>
+                    <button class="quick-view">Quick View</button>
+                    <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?q=80&w=900&auto=format&fit=crop" alt="Boxy Arabic Tee">
+                </div>
+                <div class="product-info">
+                    <div class="product-category">T-Shirt</div>
+                    <h3 class="product-title">Boxy Arabic Tee</h3>
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="rating-count">(94)</span>
+                    </div>
+                    <div class="product-bottom">
+                        <div class="price">$52</div>
+                        <button class="add-btn"><span>Add</span></button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-name="Nylon Track Pants" data-price="64" data-img="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?q=80&w=900&auto=format&fit=crop">
+                <div class="product-img">
+                    <span class="badge sale">-30%</span>
+                    <button class="heart">♡</button>
+                    <button class="quick-view">Quick View</button>
+                    <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?q=80&w=900&auto=format&fit=crop" alt="Nylon Track Pants">
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Pants</div>
+                    <h3 class="product-title">Nylon Track Pants</h3>
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <span class="rating-count">(71)</span>
+                    </div>
+                    <div class="product-bottom">
+                        <div class="price">$64<span class="price-old">$92</span></div>
+                        <button class="add-btn"><span>Add</span></button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-name="Varsity Street Jacket" data-price="120" data-img="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?q=80&w=900&auto=format&fit=crop">
+                <div class="product-img">
+                    <span class="badge dark">Premium</span>
+                    <button class="heart">♡</button>
+                    <button class="quick-view">Quick View</button>
+                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?q=80&w=900&auto=format&fit=crop" alt="Varsity Street Jacket">
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Jacket</div>
+                    <h3 class="product-title">Varsity Street Jacket</h3>
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="rating-count">(182)</span>
+                    </div>
+                    <div class="product-bottom">
+                        <div class="price">$120</div>
+                        <button class="add-btn"><span>Add</span></button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-name="Logo Cap" data-price="30" data-img="https://images.unsplash.com/photo-1521369909029-2afed882baee?q=80&w=900&auto=format&fit=crop">
+                <div class="product-img">
+                    <span class="badge">Accessory</span>
+                    <button class="heart">♡</button>
+                    <button class="quick-view">Quick View</button>
+                    <img src="https://images.unsplash.com/photo-1521369909029-2afed882baee?q=80&w=900&auto=format&fit=crop" alt="Logo Cap">
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Accessories</div>
+                    <h3 class="product-title">Logo Cap</h3>
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="rating-count">(245)</span>
+                    </div>
+                    <div class="product-bottom">
+                        <div class="price">$30</div>
+                        <button class="add-btn"><span>Add</span></button>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Collection Banner -->
+<section class="collection-banner" id="collections">
+    <div class="container">
+        <div class="collection-content">
+            <div class="section-kicker">Collection</div>
+            <h2>Designed For The New Generation</h2>
+            <p>
+                Clean fits, bold energy and premium fabrics. ESTABINA brings Arabic streetwear culture to modern fashion.
+            </p>
+            <a href="#shop" class="btn btn-primary">
+                <span>Shop Collection</span>
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Lookbook Section -->
+<section class="section" id="lookbook">
+    <div class="container">
+
+        <div class="section-head">
+            <div>
+                <div class="section-kicker">Editorial</div>
+                <h2 class="section-title">Lookbook</h2>
+            </div>
+
+            <p class="section-text">
+                Style inspiration from the ESTABINA world. Minimal, oversized and made for the street.
+            </p>
+        </div>
+
+        <div class="lookbook">
+            <div class="look tall">
+                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=900&auto=format&fit=crop" alt="Lookbook 1">
+                <div class="look-label">
+                    <b>Urban Layering</b>
+                    <span>Drop 01 styling</span>
+                </div>
+            </div>
+
+            <div class="look">
+                <img src="https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?q=80&w=900&auto=format&fit=crop" alt="Lookbook 2">
+                <div class="look-label">
+                    <b>Graphic Energy</b>
+                    <span>Premium tees</span>
+                </div>
+            </div>
+
+            <div class="look tall">
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=900&auto=format&fit=crop" alt="Lookbook 3">
+                <div class="look-label">
+                    <b>Street Uniform</b>
+                    <span>Hoodies and cargos</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="section">
+    <div class="container">
+
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-certificate"></i>
+                </div>
+                <h3>Premium Quality</h3>
+                <p>Heavy cotton, clean stitching and comfortable oversized silhouettes.</p>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-undo"></i>
+                </div>
+                <h3>Easy Returns</h3>
+                <p>Simple return process so customers can shop with confidence.</p>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-shipping-fast"></i>
+                </div>
+                <h3>Fast Shipping</h3>
+                <p>Quick dispatch and order tracking for every customer.</p>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-gem"></i>
+                </div>
+                <h3>Limited Drops</h3>
+                <p>Small batch releases that keep the brand exclusive and fresh.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="testimonials">
+    <div class="container">
+        <div class="section-head text-center">
+            <div>
+                <div class="section-kicker">Reviews</div>
+                <h2 class="section-title">What They Say</h2>
+            </div>
+        </div>
+
+        <div class="testimonials-grid">
+            <div class="testimonial">
+                <p class="testimonial-text">
+                    "ESTABINA pieces are absolutely fire! The quality is insane and the fits are perfect. Been rocking the oversized hoodie non-stop."
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">A</div>
+                    <div class="author-info">
+                        <h4>Ahmed K.</h4>
+                        <span>Dubai, UAE</span>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial">
+                <p class="testimonial-text">
+                    "Finally found a brand that gets streetwear. The cargo pants fit perfectly and the material is top tier. Worth every dirham."
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">S</div>
+                    <div class="author-info">
+                        <h4>Sara M.</h4>
+                        <span>Riyadh, KSA</span>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial">
+                <p class="testimonial-text">
+                    "Best streetwear brand in the Middle East hands down. Fast shipping, clean packaging and the clothes speak for themselves. 10/10."
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">K</div>
+                    <div class="author-info">
+                        <h4>Khalid R.</h4>
+                        <span>Cairo, Egypt</span>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Newsletter Section -->
+<section class="newsletter" id="contact">
+    <div class="container newsletter-box">
+        <div>
+            <h2>Join The ESTABINA List</h2>
+            <p>
+                Get early access to new drops, private discounts and collection announcements.
+            </p>
+
+            <div class="newsletter-perks">
+                <div class="perk">
+                    <i class="fas fa-check-circle"></i>
+                    <span>First access to new releases</span>
+                </div>
+                <div class="perk">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Exclusive member discounts</span>
+                </div>
+                <div class="perk">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Style inspiration & updates</span>
+                </div>
+            </div>
+        </div>
+
+        <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Enter your email" required>
+            <button type="submit">
+                <span>Subscribe</span>
+            </button>
+        </form>
+    </div>
+</section>
+
+<!-- Instagram Feed -->
+<section class="instagram-feed">
+    <div class="container">
+        <div class="section-head text-center">
+            <div>
+                <div class="section-kicker">Follow Us</div>
+                <h2 class="section-title">@ESTABINA</h2>
+            </div>
+        </div>
+
+        <div class="instagram-grid">
+            <div class="insta-item">
+                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=300&h=300&fit=crop" alt="Instagram">
+                <div class="insta-overlay">
+                    <i class="fab fa-instagram"></i>
+                </div>
+            </div>
+            <div class="insta-item">
+                <img src="https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?w=300&h=300&fit=crop" alt="Instagram">
+                <div class="insta-overlay">
+                    <i class="fab fa-instagram"></i>
+                </div>
+            </div>
+            <div class="insta-item">
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=300&h=300&fit=crop" alt="Instagram">
+                <div class="insta-overlay">
+                    <i class="fab fa-instagram"></i>
+                </div>
+            </div>
+            <div class="insta-item">
+                <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=300&h=300&fit=crop" alt="Instagram">
+                <div class="insta-overlay">
+                    <i class="fab fa-instagram"></i>
+                </div>
+            </div>
+            <div class="insta-item">
+                <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=300&h=300&fit=crop" alt="Instagram">
+                <div class="insta-overlay">
+                    <i class="fab fa-instagram"></i>
+                </div>
+            </div>
+            <div class="insta-item">
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=300&fit=crop" alt="Instagram">
+                <div class="insta-overlay">
+                    <i class="fab fa-instagram"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+
+        <div class="footer-grid">
+            <div>
+                <div class="footer-logo">ESTABINA</div>
+                <p class="footer-text">
+                    Premium Arabic streetwear brand creating modern essentials for the new generation.
+                </p>
+
+                <div class="socials">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+
+                <div class="payment-methods">
+                    <div class="payment-icon"><i class="fab fa-cc-visa"></i></div>
+                    <div class="payment-icon"><i class="fab fa-cc-mastercard"></i></div>
+                    <div class="payment-icon"><i class="fab fa-cc-paypal"></i></div>
+                    <div class="payment-icon"><i class="fab fa-apple-pay"></i></div>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>Shop</h3>
+                <ul>
+                    <li><a href="#shop">New Arrivals</a></li>
+                    <li><a href="#shop">Hoodies</a></li>
+                    <li><a href="#shop">T-Shirts</a></li>
+                    <li><a href="#shop">Cargos</a></li>
+                    <li><a href="#shop">Accessories</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Size Guide</a></li>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Brand</h3>
+                <ul>
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#">Lookbook</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 ESTABINA. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Terms</a>
+                <a href="#">Privacy</a>
+                <a href="#">Cookies</a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+<!-- Overlay -->
+<div class="overlay" id="overlay" onclick="closeAll()"></div>
+
+<!-- Cart Drawer -->
+<aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-head">
+        <h3>
+            <i class="fas fa-shopping-bag"></i>
+            Your Bag
+        </h3>
+        <button class="close-btn" onclick="closeCart()">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+        <div class="empty-cart">
+            <div class="empty-cart-icon">
+                <i class="fas fa-shopping-bag"></i>
+            </div>
+            <p>Your bag is empty. Add your favorite ESTABINA pieces.</p>
+        </div>
+    </div>
+
+    <div class="cart-summary" id="cartSummary" style="display:none;">
+        <div class="promo-code">
+            <input type="text" placeholder="Promo code">
+            <button>Apply</button>
+        </div>
+
+        <div class="cart-totals">
+            <div class="cart-total-row">
+                <span>Subtotal</span>
+                <span id="subtotal">$0</span>
+            </div>
+            <div class="cart-total-row">
+                <span>Shipping</span>
+                <span>Free</span>
+            </div>
+            <div class="cart-total-row total">
+                <span>Total</span>
+                <span class="amount" id="total">$0</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="cart-footer">
+        <button class="checkout" onclick="checkout()">
+            <span>Proceed to Checkout</span>
+        </button>
+        <div class="secure-checkout">
+            <i class="fas fa-lock"></i>
+            <span>Secure Checkout</span>
+        </div>
+    </div>
+</aside>
+
+<!-- Wishlist Drawer -->
+<aside class="wishlist-drawer cart-drawer" id="wishlistDrawer">
+    <div class="cart-head">
+        <h3>
+            <i class="fas fa-heart"></i>
+            Wishlist
+        </h3>
+        <button class="close-btn" onclick="closeWishlist()">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <div class="cart-items" id="wishlistItems">
+        <div class="empty-cart">
+            <div class="empty-cart-icon">
+                <i class="fas fa-heart"></i>
+            </div>
+            <p>Your wishlist is empty. Add items you love.</p>
+        </div>
+    </div>
+</aside>
+
+<!-- Search Modal -->
+<div class="search-modal" id="searchModal">
+    <div class="search-container">
+        <input type="text" class="search-input" placeholder="Search for products..." id="searchInput">
+        <button class="search-close" onclick="closeSearch()">×</button>
+        <div class="search-results" id="searchResults"></div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script>
+// ========================================
+// GLOBAL VARIABLES
+// ========================================
+
+let cart = [];
+let wishlist = [];
+const cartCount = document.querySelector(".cart-count");
+const wishlistCount = document.querySelector(".wishlist-count");
+const cartDrawer = document.getElementById("cartDrawer");
+const wishlistDrawer = document.getElementById("wishlistDrawer");
+const overlay = document.getElementById("overlay");
+const cartItems = document.getElementById("cartItems");
+const wishlistItems = document.getElementById("wishlistItems");
+const subtotalEl = document.getElementById("subtotal");
+const totalEl = document.getElementById("total");
+const cartSummary = document.getElementById("cartSummary");
+const header = document.getElementById("header");
+const scrollTop = document.getElementById("scrollTop");
+const loadingScreen = document.getElementById("loadingScreen");
+
+// ========================================
+// LOADING SCREEN
+// ========================================
+
+window.addEventListener("load", () => {
+    setTimeout(() => {
+        loadingScreen.classList.add("hidden");
+    }, 1000);
+});
+
+// ========================================
+// HEADER SCROLL
+// ========================================
+
+window.addEventListener("scroll", () => {
+    if(window.scrollY > 100){
+        header.classList.add("scrolled");
+        scrollTop.classList.add("show");
+    } else {
+        header.classList.remove("scrolled");
+        scrollTop.classList.remove("show");
+    }
+});
+
+scrollTop.addEventListener("click", () => {
+    window.scrollTo({top: 0, behavior: "smooth"});
+});
+
+// ========================================
+// ANNOUNCEMENT BAR
+// ========================================
+
+function closeAnnouncement(){
+    document.getElementById("announcement").style.display = "none";
+}
+
+// ========================================
+// MOBILE MENU
+// ========================================
+
+function toggleMenu(){
+    document.getElementById("mobileMenu").classList.toggle("active");
+    document.body.style.overflow = document.getElementById("mobileMenu").classList.contains("active") ? "hidden" : "";
+}
+
+// ========================================
+// NAVIGATION ACTIVE STATE
+// ========================================
+
+const navLinks = document.querySelectorAll(".nav-links a");
+const sections = document.querySelectorAll("section[id]");
+
+window.addEventListener("scroll", () => {
+    let current = "";
+    sections.forEach(section => {
+        const sectionTop = section.offsetTop;
+        const sectionHeight = section.clientHeight;
+        if(scrollY >= sectionTop - 200){
+            current = section.getAttribute("id");
+        }
+    });
+
+    navLinks.forEach(link => {
+        link.classList.remove("active");
+        if(link.getAttribute("href") === `#${current}`){
+            link.classList.add("active");
+        }
+    });
+});
+
+// ========================================
+// CART FUNCTIONS
+// ========================================
+
+function openCart(){
+    cartDrawer.classList.add("active");
+    overlay.classList.add("active");
+    document.body.style.overflow = "hidden";
+}
+
+function closeCart(){
+    cartDrawer.classList.remove("active");
+    overlay.classList.remove("active");
+    document.body.style.overflow = "";
+}
+
+function updateCart(){
+    cartCount.textContent = cart.reduce((sum, item) => sum + item.quantity, 0);
+
+    if(cart.length === 0){
+        cartItems.innerHTML = `
+            <div class="empty-cart">
+                <div class="empty-cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                </div>
+                <p>Your bag is empty. Add your favorite ESTABINA pieces.</p>
+            </div>
+        `;
+        cartSummary.style.display = "none";
+        return;
+    }
+
+    cartSummary.style.display = "block";
+    let subtotal = 0;
+
+    cartItems.innerHTML = cart.map((item, index) => {
+        subtotal += item.price * item.quantity;
+
+        return `
+            <div class="cart-item">
+                <div class="cart-item-img">
+                    <img src="${item.img}" alt="${item.name}">
+                </div>
+                <div class="cart-item-details">
+                    <h4>${item.name}</h4>
+                    <p>Size: ${item.size || "M"}</p>
+                    <div class="cart-item-price">$${item.price}</div>
+                    <div class="quantity-selector">
+                        <button class="qty-btn" onclick="changeQuantity(${index}, -1)">-</button>
+                        <span class="qty-value">${item.quantity}</span>
+                        <button class="qty-btn" onclick="changeQuantity(${index}, 1)">+</button>
+                    </div>
+                </div>
+                <button class="remove-item" onclick="removeItem(${index})" title="Remove">
+                    <i class="fas fa-trash"></i>
+                </button>
+            </div>
+        `;
+    }).join("");
+
+    subtotalEl.textContent = "$" + subtotal;
+    totalEl.textContent = "$" + subtotal;
+}
+
+function changeQuantity(index, change){
+    cart[index].quantity += change;
+    if(cart[index].quantity <= 0){
+        cart.splice(index, 1);
+    }
+    updateCart();
+    saveCart();
+}
+
+function removeItem(index){
+    cart.splice(index, 1);
+    updateCart();
+    saveCart();
+}
+
+function checkout(){
+    if(cart.length === 0){
+        alert("Your bag is empty.");
+        return;
+    }
+
+    alert("Checkout demo. Total: " + totalEl.textContent + "\n\nConnect this to Shopify, Stripe, PayPal or your payment gateway.");
+}
+
+function saveCart(){
+    localStorage.setItem("estabina_cart", JSON.stringify(cart));
+}
+
+function loadCart(){
+    const saved = localStorage.getItem("estabina_cart");
+    if(saved){
+        cart = JSON.parse(saved);
+        updateCart();
+    }
+}
+
+// ========================================
+// WISHLIST FUNCTIONS
+// ========================================
+
+function openWishlist(){
+    wishlistDrawer.classList.add("active");
+    overlay.classList.add("active");
+    document.body.style.overflow = "hidden";
+}
+
+function closeWishlist(){
+    wishlistDrawer.classList.remove("active");
+    overlay.classList.remove("active");
+    document.body.style.overflow = "";
+}
+
+function updateWishlist(){
+    wishlistCount.textContent = wishlist.length;
+
+    if(wishlist.length === 0){
+        wishlistItems.innerHTML = `
+            <div class="empty-cart">
+                <div class="empty-cart-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <p>Your wishlist is empty. Add items you love.</p>
+            </div>
+        `;
+        return;
+    }
+
+    wishlistItems.innerHTML = wishlist.map((item, index) => {
+        return `
+            <div class="cart-item">
+                <div class="cart-item-img">
+                    <img src="${item.img}" alt="${item.name}">
+                </div>
+                <div class="cart-item-details">
+                    <h4>${item.name}</h4>
+                    <div class="cart-item-price">$${item.price}</div>
+                    <button class="add-btn" onclick="moveToCart(${index})">
+                        <span>Add to Bag</span>
+                    </button>
+                </div>
+                <button class="remove-item" onclick="removeFromWishlist(${index})" title="Remove">
+                    <i class="fas fa-trash"></i>
+                </button>
+            </div>
+        `;
+    }).join("");
+}
+
+function removeFromWishlist(index){
+    wishlist.splice(index, 1);
+    updateWishlist();
+    saveWishlist();
+}
+
+function moveToCart(index){
+    const item = wishlist[index];
+    cart.push({...item, quantity: 1});
+    wishlist.splice(index, 1);
+    updateCart();
+    updateWishlist();
+    saveCart();
+    saveWishlist();
+}
+
+function saveWishlist(){
+    localStorage.setItem("estabina_wishlist", JSON.stringify(wishlist));
+}
+
+function loadWishlist(){
+    const saved = localStorage.getItem("estabina_wishlist");
+    if(saved){
+        wishlist = JSON.parse(saved);
+        updateWishlist();
+    }
+}
+
+// ========================================
+// SEARCH MODAL
+// ========================================
+
+function openSearch(){
+    document.getElementById("searchModal").classList.add("active");
+    overlay.classList.add("active");
+    document.getElementById("searchInput").focus();
+    document.body.style.overflow = "hidden";
+}
+
+function closeSearch(){
+    document.getElementById("searchModal").classList.remove("active");
+    overlay.classList.remove("active");
+    document.body.style.overflow = "";
+}
+
+// ========================================
+// CLOSE ALL
+// ========================================
+
+function closeAll(){
+    closeCart();
+    closeWishlist();
+    closeSearch();
+}
+
+// ========================================
+// PRODUCT INTERACTIONS
+// ========================================
+
+document.querySelectorAll(".add-btn").forEach(button => {
+    button.addEventListener("click", function(){
+        const card = this.closest(".product-card");
+
+        const product = {
+            name: card.dataset.name,
+            price: Number(card.dataset.price),
+            img: card.dataset.img,
+            quantity: 1,
+            size: "M"
+        };
+
+        cart.push(product);
+        updateCart();
+        saveCart();
+        openCart();
+
+        this.innerHTML = '<span>Added ✓</span>';
+        setTimeout(() => {
+            this.innerHTML = '<span>Add</span>';
+        }, 1500);
+    });
+});
+
+document.querySelectorAll(".heart").forEach(button => {
+    button.addEventListener("click", function(){
+        this.classList.toggle("active");
+        const isActive = this.classList.contains("active");
+        this.textContent = isActive ? "♥" : "♡";
+
+        if(isActive){
+            const card = this.closest(".product-card");
+            const product = {
+                name: card.dataset.name,
+                price: Number(card.dataset.price),
+                img: card.dataset.img
+            };
+            wishlist.push(product);
+        } else {
+            // Remove from wishlist logic here
+        }
+
+        updateWishlist();
+        saveWishlist();
+    });
+});
+
+// ========================================
+// NEWSLETTER FORM
+// ========================================
+
+document.getElementById("newsletterForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    const email = this.querySelector("input").value;
+    if(email){
+        alert("Thank you for joining ESTABINA! 🔥\n\nCheck your inbox for exclusive deals.");
+        this.reset();
+    }
+});
+
+// ========================================
+// SMOOTH SCROLL
+// ========================================
+
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener("click", function(e){
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute("href"));
+        if(target){
+            const offset = 100;
+            const targetPosition = target.offsetTop - offset;
+            window.scrollTo({
+                top: targetPosition,
+                behavior: "smooth"
+            });
+        }
+    });
+});
+
+// ========================================
+// SCROLL ANIMATIONS
+// ========================================
+
+const observerOptions = {
+    threshold: 0.1,
+    rootMargin: "0px 0px -100px 0px"
+};
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if(entry.isIntersecting){
+            entry.target.classList.add("visible");
+        }
+    });
+}, observerOptions);
+
+document.querySelectorAll(".product-card, .category, .feature, .testimonial").forEach(el => {
+    observer.observe(el);
+});
+
+// ========================================
+// KEYBOARD SHORTCUTS
+// ========================================
+
+document.addEventListener("keydown", (e) => {
+    // ESC to close modals
+    if(e.key === "Escape"){
+        closeAll();
+        toggleMenu();
+    }
+
+    // Ctrl/Cmd + K to open search
+    if((e.ctrlKey || e.metaKey) && e.key === "k"){
+        e.preventDefault();
+        openSearch();
+    }
+});
+
+// ========================================
+// INITIALIZE
+// ========================================
+
+loadCart();
+loadWishlist();
+
+console.log("%cESTABINA", "font-size:40px; font-weight:900; color:#b1123b;");
+console.log("%cPremium Arabic Streetwear", "font-size:14px; color:#666;");
+</script>
+
+</body>
+</html>
